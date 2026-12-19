@@ -95,4 +95,4 @@ Questions? [Open an issue](https://github.com/dreamiurg/mountaineers-assistant/i
 - **[claude-mountaineering-skills](https://github.com/dreamiurg/claude-mountaineering-skills)** — automated route research: weather, hazards, and trip reports in one report
 - more at [dreamiurg.net/projects](https://dreamiurg.net/projects/)
 
-Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/dreamiurg) — appreciated, never expected.
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://buymeacoffee.com/dreamiurg) or [sponsor me on GitHub](https://github.com/sponsors/dreamiurg).
